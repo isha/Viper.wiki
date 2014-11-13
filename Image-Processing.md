@@ -131,7 +131,7 @@ Convert each pixel in the image to black or white depending if they are above or
 The effect is applied immediately.
 
 Special Parameters:
-* `threshold`: A decimal value between 0.0, corresponding to black, and 1.0, corresponding to white. Any values input outside this range are automatically constrained to be within the valid range.
+* `threshold`: A decimal value between 0.0, corresponding to white, and 1.0, corresponding to black. Any values input outside this range are automatically constrained to be within the valid range.
 
 Usage:
 ```

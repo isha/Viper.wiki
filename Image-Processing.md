@@ -17,7 +17,7 @@ Blur the image to a specified degree.
 The effect is applied immediately.
 
 Special Parameters:  
-* `blur`: An integer value between 1 and 10. Higher values indicate more blur.  
+* `blur`: An integer value between 1 and 5. Higher values indicate more blur.  If values outside the range of 1 and 5 are input as a parameter, they are automatically constrained between 1 and 5. 
 
 Usage:  
 ```
@@ -25,7 +25,7 @@ Usage:
   "deviceId": "2",
   "id": 0,
   "method": "update",
-  "blur": 6
+  "blur": 5
 },
 ```
 ---

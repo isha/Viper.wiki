@@ -146,11 +146,13 @@ Usage:
 
 <a name="transparency"/>
 ### Transparency 
-Set the degree of transparency of the image.
-The complete effect occurs over a specified amount of time with a specified amount of updates (and therefore, update frequency). More updates make the transition smoother, but can slow down the overall performance.
+Adjust the degree of transparency of the image, relative to its current transparency.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.
 
 Special Parameters:
-* `transparency`: a decimal value between 1 (almost completely transparent) and 255 (opaque)
+* `transparency`: The magnitude of change that will be applied to the transparency, relative to the current transparency value. Positive values indicate increased transparency and negative values indicate increased opaqueness. (For example - if a value of 30 is sent, the image will become 30 units more transparent compared to the current value.) Any value can be sent as this parameter, but the final adjusted transparency value is constrained within 1-255.
+* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
 
 Usage:
 ```
@@ -167,11 +169,13 @@ Usage:
 
 <a name="brightness"/>
 ### Brightness 
-Set the brightness of picture.
-The complete effect occurs over a specified amount of time with a specified amount of updates (and therefore, update frequency). More updates make the transition smoother, but can slow down the overall performance.
+Adjust the brightness of the image, relative to its current colour values.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.
 
 Special Parameters:
-* `brightness`: an integer value between -255 and 255. Negative values makes the image darker and positive values make the image brighter.
+* `brightness`: The magnitude of change that will be applied to the brightness. Each colour value (Red, Green, and Blue) for every pixel in the image is incremented (or decremented) by the number specified in this parameter. Positive values indicate increased brightness and negative values indicate increased darkness. Any integer value can be input, but the resultant RGB values are constrained between 0 and 255. 
+* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
 
 Usage:
 ```
@@ -188,12 +192,14 @@ Usage:
 
 <a name="hue"/>
 ### Hue 
-Adjust the RGB values of a picture.
-The complete effect occurs over a specified amount of time with a specified amount of updates (and therefore, update frequency). More updates make the transition smoother, but can slow down the overall performance.
+Adjust the Red/Green/Blue values of the image, relative to its current colour values.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.
 
 Special Parameters:
 * `hue`: The actual value of this key is not used.
-* `red` / `green` / `blue`: Each of these parameters takes an integer value that increases the intensity of that colour if it is positive, and decreases it if it is negative. Numbers can range between -255 and 255, but each respective RGB value will be constrained between 0 and 255. 
+* `red` / `green` / `blue`: The magnitude of change that will be applied to that particular colour. The corresponding colour value for every pixel in the image is incremented (or decremented) by the number specified in this parameter. Positive values indicate increased colour intensity and negative values indicate decreased colour intensity. Any integer value can be input, but the resultant RGB values are constrained between 0 and 255. 
+* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
 
 Usage:
 ```
@@ -205,8 +211,8 @@ Usage:
  "red": 0,
  "green": 50,
  "blue": 10,
-"totalupdates": 3000
-"numupdates": 30
+ "totalupdates": 3000
+ "numupdates": 30
 },
 ```
 --- 

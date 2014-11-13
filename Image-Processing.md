@@ -17,7 +17,7 @@ Blur the image to a specified degree.
 The effect is applied immediately.
 
 Special Parameters:  
-* `blur`: An integer value between 1 and 5. Higher values indicate more blur.  If values outside the range of 1 and 5 are input as a parameter, they are automatically constrained between 1 and 5. 
+* `blur`: An integer value between 1 and 5. Higher values indicate more blur.  If values outside this range are input as a parameter, they are automatically constrained to be within the proper range. 
 
 Usage:  
 ```
@@ -74,7 +74,7 @@ Limit the amount of colours in a picture to the specified number.
 The effect is applied immediately.
 
 Special Parameters:
-* `posterize`: An integer value between 2 and 255. Lower values produce more extreme results.
+* `posterize`: An integer value between 2 and 255. Lower values produce more extreme results. Any values input outside of this range are automatically constrained to be within the valid range.
 
 Usage:
 ```
@@ -131,7 +131,7 @@ Convert each pixel in the image to black or white depending if they are above or
 The effect is applied immediately.
 
 Special Parameters:
-* `threshold`: a decimal value between 0.0, corresponding to black, and 1.0, corresponding to white.
+* `threshold`: A decimal value between 0.0, corresponding to black, and 1.0, corresponding to white. Any values input outside this range are automatically constrained to be within the valid range.
 
 Usage:
 ```

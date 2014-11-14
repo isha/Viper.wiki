@@ -180,9 +180,7 @@ Usage:
 "deviceId": "90",
 "id": 0
 "method": "update",
-"transparency": 100,
-"totalupdates": 3000
-"numupdates": 30
+"setTransparency": 100
 },
 ```
 

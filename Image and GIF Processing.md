@@ -6,8 +6,8 @@
 [Erode](#erode)  
 [Dilate](#dilate)  
 [Threshold](#threshold)  
-[Transparency](#transparency)
-[setTransparency](#setTransparency)
+[Transparency](#transparency)  
+[setTransparency](#setTransparency)  
 [Brightness](#brightness)  
 [Hue](#hue)  
 

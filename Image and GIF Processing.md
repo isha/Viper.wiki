@@ -6,7 +6,8 @@
 [Erode](#erode)  
 [Dilate](#dilate)  
 [Threshold](#threshold)  
-[Transparency](#transparency)  
+[Transparency](#transparency)
+[setTransparency](#setTransparency)
 [Brightness](#brightness)  
 [Hue](#hue)  
 
@@ -150,7 +151,7 @@ Adjust the degree of transparency of the image, relative to its current transpar
 The complete effect occurs over a specified amount of time with a specified amount of effect updates.
 
 Special Parameters:
-* `transparency`: The magnitude of change that will be applied to the transparency, relative to the current transparency value. Positive values indicate increased transparency and negative values indicate increased opaqueness. (For example - if a value of 30 is sent, the image will become 30 units more transparent compared to the current value.) Any value can be sent as this parameter, but the final adjusted transparency value is constrained within 1-255.
+* `transparency`: The magnitude of change that will be applied to the transparency, relative to the current transparency value. Positive values indicate increased opacity and negative values indicate increased transparency. (For example - if a value of -30 is sent, the image will become 30 units more transparent compared to the current value.) Any value can be sent as this parameter, but the final adjusted transparency value is constrained within 1-255, with 1 being almost completely transparent, and 255 being fully opaque.
 * `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
 * `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
 
@@ -166,7 +167,26 @@ Usage:
 },
 ```
 ---
+<a name="setTransparency"/>
+### setTransparency 
+Adjust the degree of transparency of the image. Differs from the normal "transparency" function because it is absolute, and NOT relative to its current transparency. The effect is applied immediately.
 
+Special Parameters:
+* `setTransparency`: The transparency value of the whole image, between 1 and 255. 1 indicates an almost completely transparent image and 255 indicates a completely opaque image.
+
+Usage:
+```
+{
+"deviceId": "90",
+"id": 0
+"method": "update",
+"transparency": 100,
+"totalupdates": 3000
+"numupdates": 30
+},
+```
+
+---
 <a name="brightness"/>
 ### Brightness 
 Adjust the brightness of the image, relative to its current colour values.

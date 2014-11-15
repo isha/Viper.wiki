@@ -1,5 +1,9 @@
-Welcome to the Viper wiki!
+Welcome to **Viper** - a realtime performance system to engage with image and video manipulation. It includes support for multiple channel image/video processing through OSC instructions to the Viper server. If this is your first time hearing about this project, we recommend starting with the [Viper website](http://ishakumaarr.com/Viper/).
 
-This project is part of UBCs Electrical and Computer Engineering department capstone course.
+##### Sample Clients
+* [Remote Image Manipulation Environment or RIME](https://github.com/adamjberg/RIME)
 
-Check out the **[Image Processing](wiki/Image-Processing)** to read more about the available image processing effects and sample OSC messages relevant to them.
+The Viper project is part of UBCs Electrical and Computer Engineering department capstone course and is currently maintained by @isha, @joeycarlos, @joh9p and @anupam110191.
+
+This wiki is the main source of documentation for developers working with (or contributing to) the Viper project. Please choose your topic from the sidebar on the right.
+

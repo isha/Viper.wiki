@@ -1,0 +1,24 @@
+**Getting Started**
+
+* [[Installation]]
+
+**Image Processing**
+
+* [[Basic Image and Animated gif]]
+* [[Image and GIF Processing]]
+
+**Video Processing**
+
+* [[Basic Video]]
+* [[Video Effects]]
+
+**Advanced**
+
+* [[Master Controls]]
+* [[Recording Instructions]]
+
+**Useful Resources**
+
+* [[Troubleshooting]]
+* [[Filing Bug Reports]]
+

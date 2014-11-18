@@ -3,6 +3,7 @@
 [File does not exist](#fileexist)  
 [Device ID issues](#deviceid)  
 [Lagging / Performance Issues](#perf)   
+[Other](#other)  
 
 ---
 <a name="invalidid"/>
@@ -47,3 +48,13 @@ If you notice lagging of gifs, images etc or general performance issues, try the
 Sometimes non-animated images have a `.gif` file extension. These images will be categorized at animated gifs by Viper and will follow different code paths. If this image is **not** an animated image, the effects will not show up - for reasons unknown.
 
 A possible solution is to convert the file into a .jpg or .png.
+
+---
+<a name="other"/>
+### Other
+
+Your issue isn't covered here?   
+Finding some part of the wiki hard to understand?    
+Believe that something is incorrectly noted here?
+
+Help us maintain the usefulness of the wiki by letting the maintainer know of the situation or contributing to the wiki yourself. Any contributions are appreciated! See [[Filing Bug Reports]] for more info.

@@ -16,6 +16,7 @@
 
 * [[Master Controls]]
 * [[Recording Instructions]]
+* [[Background Image or Video]]
 
 **Useful Resources**
 

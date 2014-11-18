@@ -6,7 +6,7 @@ Initially we used an iPhone application called "TouchOSC" which allows us to sen
 
 The test station is included in the image attached to this post. 
 
-The messages should be sent in a JSON format as shown in the image included. 
+The messages should be sent in a JSON format as shown in the image included. Additionally, the channel in which the messages will be sent is determined by the Device Identification number. By keeping the Device ID the same for all the messages we can send all of them through one single channel. 
 
 [PD Test Station ](http://tinypic.com/r/2d27j3q/8)
 

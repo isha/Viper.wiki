@@ -19,7 +19,7 @@
 <a name="blur"/>
 ### Blur
 Blur the image to a specified degree.
-The effect is applied immediately.
+The effect is applied immediately.  
 ![](https://cloud.githubusercontent.com/assets/3201506/5114691/ed3cc886-6fef-11e4-9da7-5af1911fbe50.jpg)  
   
 Special Parameters:  
@@ -28,10 +28,10 @@ Special Parameters:
 Usage:  
 ```
 {
-  "deviceId": "2",
+  "deviceId": "1",
   "id": 0,
   "method": "update",
-  "blur": 5
+  "blur": 4
 },
 ```
 ---

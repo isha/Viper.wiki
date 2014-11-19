@@ -9,7 +9,11 @@
 [Transparency](#transparency)  
 [setTransparency](#setTransparency)  
 [Brightness](#brightness)  
+[setBrightness](#setBrightness)
 [Hue](#hue)  
+[setRed](#setRed)
+[setGreen](#setGreen)
+[setBlue](#setBlue)
 
 ---
 <a name="blur"/>
@@ -207,6 +211,14 @@ Usage:
 },
 ```
 ---
+<a name="setBrightness"/>
+### setBrightness
+Adjust the brightness of the image. Differs from the normal "brightness" function because the resulting brightness is always relative to the original image (instead of its current state). The effect is applied immediately.
+
+Special Parameters:
+* `setBrightness`: The degree of brightness relative to the original image. 
+
+---
 
 <a name="hue"/>
 ### Hue 
@@ -234,3 +246,54 @@ Usage:
 },
 ```
 --- 
+<a name="setRed"/>
+### setRed
+Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.
+
+Special Parameters:
+* `setRed`: The degree of intensity of red colour relative to the original image. Values can be positive (more red) or negative (less red), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
+
+Usage:
+```
+{
+ "deviceId": "90",
+ "id": 0
+ "method": "update",
+ "setRed": 100
+},
+```
+---
+<a name="setGreen"/>
+### setGreen
+Adjust the intensity of green in the image. The resulting green values are always relative to the original image (instead of its current state). The effect is applied immediately.
+
+Special Parameters:
+* `setGreen`: The degree of intensity of green colour relative to the original image. Values can be positive (more red) or negative (less green), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
+
+Usage:
+```
+{
+ "deviceId": "90",
+ "id": 0
+ "method": "update",
+ "setGreen": 100
+},
+```
+---
+<a name="setBlue"/>
+### setBlue
+Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.
+
+Special Parameters:
+* `setBlue`: The degree of intensity of red colour relative to the original image. Values can be positive (more red) or negative (less red), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
+
+Usage:
+```
+{
+ "deviceId": "90",
+ "id": 0
+ "method": "update",
+ "setBlue": 100
+},
+```
+---

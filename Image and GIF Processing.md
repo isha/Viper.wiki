@@ -49,7 +49,7 @@ Special Parameters:
 Usage: 
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "gray": 0,
@@ -70,7 +70,7 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "invert": 0,
@@ -91,10 +91,10 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
-"posterize": 10,
+"posterize": 4,
 },
 ```
 ---
@@ -112,7 +112,7 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "erode": 0,
@@ -133,7 +133,7 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "dilate": 0,
@@ -154,7 +154,7 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "threshold": 0.5,

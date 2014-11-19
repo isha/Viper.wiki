@@ -177,13 +177,13 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
-"id": 0
+"deviceId": "1",
 "method": "update",
-"transparency": 100,
-"totaltime": 3000
-"numupdates": 30
-},
+"id": 0,
+"transparency": -150,
+"totaltime": 1000,
+"numupdates": 10
+}
 ```
 ---
 <a name="setTransparency"/>
@@ -221,13 +221,13 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
-"id": 0
+"deviceId": "1",
 "method": "update",
-"brightness": -50,
-"totaltime": 3000
-"numupdates": 30
-},
+"id": 0,
+"brightness": 100,
+"totaltime": 1000,
+"numupdates": 10
+}
 ```
 ---
 <a name="setBrightness"/>
@@ -267,16 +267,16 @@ Special Parameters:
 Usage:
 ```
 {
- "deviceId": "90",
- "id": 0
- "method": "update",
- "hue": 0,
- "red": 0,
- "green": 50,
- "blue": 10,
- "totaltime": 3000
- "numupdates": 30
-},
+"deviceId": "1",
+"method": "update",
+"id": 0,
+"hue": 0,
+"red": 100,
+"green": -50,
+"blue": 100,
+"totaltime": 1000,
+"numupdates": 10
+}
 ```
 --- 
 <a name="setRed"/>

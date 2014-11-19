@@ -196,10 +196,10 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
-"setTransparency": 100
+"setTransparency": 50
 },
 ```
 
@@ -238,7 +238,7 @@ Special Parameters:
 Usage:
 ```
 {
-"deviceId": "90",
+"deviceId": "1",
 "id": 0
 "method": "update",
 "setBrightness": 100,
@@ -285,7 +285,7 @@ Special Parameters:
 Usage:
 ```
 {
- "deviceId": "90",
+ "deviceId": "1",
  "id": 0
  "method": "update",
  "setRed": 100
@@ -304,7 +304,7 @@ Special Parameters:
 Usage:
 ```
 {
- "deviceId": "90",
+ "deviceId": "1",
  "id": 0
  "method": "update",
  "setGreen": 100
@@ -323,7 +323,7 @@ Special Parameters:
 Usage:
 ```
 {
- "deviceId": "90",
+ "deviceId": "1",
  "id": 0
  "method": "update",
  "setBlue": 100

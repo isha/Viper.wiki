@@ -22,15 +22,15 @@ Use
 -	First create an object called “sendOSC”.
 
 -	Create another object called “send /rime deviceId oijgoaij2ojgawojfiawfjoa method create posX 0 posY 0 background 0 image ocean.jpg id 9”. This is the sample message we want to send to processing. It will cause a background image of a particular file (“ocean.jpg”) appear on the screen. 
-      o	The “/rime” indicates where the message is coming from. 
-      o	The deviceID is specific to the channel in which the message is travelling through, so changing the deviceID       means changing the channel.    
-      o	The “method” can be “create” or “update” depending on what we want to manipulate. In this case we want to create a new image on the screen.
-      o	Pos  X and Pos Y will determine where in the screen the image will be placed relative to the origin. 
-      o	The “background” indiciates that the image should appear behind any other images that are called upon later. 
-      o	 The Id number refers to the particular image you want to manipulate. In this case id 9 will refer to the file ocean.jpg. 
+      -	The “/rime” indicates where the message is coming from. 
+      -	The deviceID is specific to the channel in which the message is travelling through, so changing the deviceID       means changing the channel.    
+      -	The “method” can be “create” or “update” depending on what we want to manipulate. In this case we want to create a new image on the screen.
+      -	Pos  X and Pos Y will determine where in the screen the image will be placed relative to the origin. 
+      -The “background” indiciates that the image should appear behind any other images that are called upon later. 
+      -	 The Id number refers to the particular image you want to manipulate. In this case id 9 will refer to the file ocean.jpg. 
 
 -	We create a final object as such “connect 206.87.128.212 11000”. 
-      o	This will determine where we want to send our messages. The host IP address of the system you would like to send to is the first parameter and the port is the second. 
+      -	This will determine where we want to send our messages. The host IP address of the system you would like to send to is the first parameter and the port is the second. 
 
 -	Connect the output of the message object and the connect object to the input of the sendOSC object. This will now allow us to send OSC messages by clicking on first the connect object an then the message object. 
 

@@ -209,7 +209,9 @@ Usage:
 <a name="brightness"/>
 ### Brightness 
 Adjust the brightness of the image, relative to its current colour values.
-The complete effect occurs over a specified amount of time with a specified amount of effect updates.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5116372/1666741a-6ffe-11e4-8c6e-5f84753a6248.gif)
 
 Special Parameters:
 * `brightness`: The magnitude of change that will be applied to the brightness. Each colour value (Red, Green, and Blue) for every pixel in the image is incremented (or decremented) by the number specified in this parameter. Positive values indicate increased brightness and negative values indicate increased darkness. Any integer value can be input, but the resultant RGB values are constrained between 0 and 255. 
@@ -252,7 +254,9 @@ Usage:
 <a name="hue"/>
 ### Hue 
 Adjust the Red/Green/Blue values of the image, relative to its current colour values.
-The complete effect occurs over a specified amount of time with a specified amount of effect updates.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5116373/1839ef42-6ffe-11e4-84d3-97aed0184e67.gif)
 
 Special Parameters:
 * `hue`: The actual value of this key is not used.

@@ -162,7 +162,7 @@ Usage:
 "id": 0
 "method": "update",
 "transparency": 100,
-"totalupdates": 3000
+"totaltime": 3000
 "numupdates": 30
 },
 ```
@@ -202,7 +202,7 @@ Usage:
 "id": 0
 "method": "update",
 "brightness": -50,
-"totalupdates": 3000
+"totaltime": 3000
 "numupdates": 30
 },
 ```
@@ -229,7 +229,7 @@ Usage:
  "red": 0,
  "green": 50,
  "blue": 10,
- "totalupdates": 3000
+ "totaltime": 3000
  "numupdates": 30
 },
 ```

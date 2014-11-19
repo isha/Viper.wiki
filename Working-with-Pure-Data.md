@@ -19,7 +19,7 @@ _**Use**_
 
 -	 To be able to send messages from PD to processing we need to use the empty screen in which we can create objects. 
 
--	First create an object called “sendOSC”.
+-	First create an object called “sendOSC”. An object can be created by clicking on the "put" drop down menu from the top bar and then clicking on "object". 
 
 -	Create another object called “send /rime deviceId oijgoaij2ojgawojfiawfjoa method create posX 0 posY 0 background 0 image ocean.jpg id 9”. This is the sample message we want to send to processing. It will cause a background image of a particular file (“ocean.jpg”) appear on the screen. 
       -	The “/rime” indicates where the message is coming from. 

@@ -18,6 +18,7 @@
 * [[Recording Instructions]]
 * [[Background Image or Video]]
 * [[On-screen Text]]
+* [[Pre-scheduling of Events]]
 
 **Useful Resources**
 

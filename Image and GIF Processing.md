@@ -39,8 +39,10 @@ Usage:
 <a name="gray"/>
 ### Gray
 Remove all colour from a picture and instead, display it in grayscale. 
-The effect is applied immediately.
-
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114890/a78b4806-6ff1-11e4-9fb8-591a9f51ca30.jpg)
+  
 Special Parameters:
 * `gray`: The actual value of this key is not used.
 
@@ -58,7 +60,9 @@ Usage:
 <a name="invert"/>
 ### Invert 
 Invert all the colours in an image
-The effect is applied immediately.
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114891/a98dbcec-6ff1-11e4-8458-8c4397c75a94.jpg)
 
 Special Parameters:
 * `invert`: The actual value of this key is not used.
@@ -77,8 +81,10 @@ Usage:
 <a name="posterize"/>
 ### Posterize
 Limit the amount of colours in a picture to the specified number.
-The effect is applied immediately.
-
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114893/ab8a5a50-6ff1-11e4-896a-9879cba0559c.jpg)
+  
 Special Parameters:
 * `posterize`: An integer value between 2 and 255. Lower values produce more extreme results. Any values input outside of this range are automatically constrained to be within the valid range.
 
@@ -96,8 +102,10 @@ Usage:
 <a name="erode"/>
 ### Erode
 Reduce the amount of light areas in the image.
-The effect is applied immediately.
-
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114895/ad7b0f1c-6ff1-11e4-984e-c46facd88c2f.jpg)
+  
 Special Parameters:
 * `erode`: The actual value of this key is not used.
 
@@ -115,8 +123,10 @@ Usage:
 <a name="dilate"/>
 ### Dilate 
 Reduce the amount of dark areas in the image.
-The effect is applied immediately.
-
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114897/af739ab4-6ff1-11e4-9b90-58e5da5d13a1.jpg)
+  
 Special Parameters:
 * `dilate`: The actual value of this key is not used.
 
@@ -134,8 +144,10 @@ Usage:
 <a name="threshold"/>
 ### Threshold
 Convert each pixel in the image to black or white depending if they are above or below a certain threshold value.
-The effect is applied immediately.
-
+The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5114899/b0a4de0c-6ff1-11e4-8186-f8177a2caae5.jpg)
+  
 Special Parameters:
 * `threshold`: A decimal value between 0.0, corresponding to white, and 1.0, corresponding to black. Any values input outside this range are automatically constrained to be within the valid range.
 

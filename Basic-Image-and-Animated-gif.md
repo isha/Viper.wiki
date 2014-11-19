@@ -2,6 +2,7 @@
 [Creating Images](#creatingimg)  
 [Creating Animated gifs](#creatinggif)  
 [Moving](#moving)  
+[Scaling](#scaling)   
 [Removing](#removing)
 
 ---
@@ -63,6 +64,24 @@ Sample message:
     "endY": 80
   },
 ```
+---
+<a name="scaling"/>
+### Scaling
+
+Images and gifs can be scaled in size. The parameter to be passed for scaling is:
+* `scale`: this is the percentage by which the image of gif must be scaled. **Note** that this is a draw time operation and will not affect the actual width and height. Any subsequent draws of this image or gif will use this scale (until its changed in a later message).
+
+Sample message:
+```
+  {
+    "deviceId": "99",
+    "method": "update",
+    "id": 0,
+    "scale": 200
+  },
+```
+
+The above message will now draw the image with id 0 double its size (i.e. 200%).
 
 ---
 <a name="removing"/>

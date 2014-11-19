@@ -8,7 +8,7 @@ The messages should be sent in a JSON format as shown in the image included. Add
 
 Below are step by step instructions on the Installation and Use of Pure Data. Additionally I have included an image of the test station to clarify the steps. 
 
-_**Installation **_
+_**Installation**_
 
 -	To install PD first go to puredata.info/downloads and click on the PD- Extended icon.
 

@@ -3,6 +3,7 @@
 [File does not exist](#fileexist)  
 [Device ID issues](#deviceid)  
 [Lagging / Performance Issues](#perf)   
+[Effects not showing up on image](#gifeffect)   
 [Other](#other)  
 
 ---

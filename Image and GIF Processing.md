@@ -9,11 +9,11 @@
 [Transparency](#transparency)  
 [setTransparency](#setTransparency)  
 [Brightness](#brightness)  
-[setBrightness](#setBrightness)
+[setBrightness](#setBrightness)  
 [Hue](#hue)  
-[setRed](#setRed)
-[setGreen](#setGreen)
-[setBlue](#setBlue)
+[setRed](#setRed)  
+[setGreen](#setGreen)  
+[setBlue](#setBlue)  
 
 ---
 <a name="blur"/>

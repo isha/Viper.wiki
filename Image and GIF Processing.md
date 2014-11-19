@@ -20,7 +20,8 @@
 ### Blur
 Blur the image to a specified degree.
 The effect is applied immediately.
-![](https://cloud.githubusercontent.com/assets/3201506/5114691/ed3cc886-6fef-11e4-9da7-5af1911fbe50.jpg)
+![](https://cloud.githubusercontent.com/assets/3201506/5114691/ed3cc886-6fef-11e4-9da7-5af1911fbe50.jpg)  
+  
 Special Parameters:  
 * `blur`: An integer value between 1 and 5. Higher values indicate more blur.  If values outside this range are input as a parameter, they are automatically constrained to be within the proper range. 
 

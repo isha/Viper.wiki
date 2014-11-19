@@ -285,7 +285,7 @@ Usage:
 Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.
 
 Special Parameters:
-* `setBlue`: The degree of intensity of red colour relative to the original image. Values can be positive (more red) or negative (less red), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
+* `setBlue`: The degree of intensity of red colour relative to the original image. Values can be positive (more blue) or negative (less blue), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
 
 Usage:
 ```

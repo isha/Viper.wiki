@@ -3,7 +3,7 @@ Welcome to **Viper** - a realtime performance system to engage with image and vi
 ##### Sample Clients
 * [Remote Image Manipulation Environment or RIME](https://github.com/adamjberg/RIME)
 
-The Viper project is part of UBCs Electrical and Computer Engineering department capstone course and is currently maintained by @isha, @joeycarlos, @joh9p and @anupam110191.
+The Viper project is part of UBCs Electrical and Computer Engineering department capstone course and is currently maintained by [@isha](http://github.com/isha), [@joeycarlos](http://github.com/joeycarlos), [@joh9p](http://github.com/joh9p) and [@anupam110191](http://github.com/anupam110191).
 
 This wiki is the main source of documentation for developers working with (or contributing to) the Viper project. Please choose your topic from the sidebar on the right.
 

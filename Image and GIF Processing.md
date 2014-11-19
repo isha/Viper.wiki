@@ -186,7 +186,9 @@ Usage:
 ---
 <a name="setTransparency"/>
 ### setTransparency 
-Adjust the degree of transparency of the image. Differs from the normal "transparency" function because it is absolute, and NOT relative to its current transparency. The effect is applied immediately.
+Adjust the degree of transparency of the image. Differs from the normal "transparency" function because it is absolute, and NOT relative to its current transparency. The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115250/3a4a4bc2-6ff4-11e4-95f9-8da0bb88bd8d.jpg)
 
 Special Parameters:
 * `setTransparency`: The transparency value of the whole image, between 1 and 255. 1 indicates an almost completely transparent image and 255 indicates a completely opaque image.
@@ -226,10 +228,22 @@ Usage:
 ---
 <a name="setBrightness"/>
 ### setBrightness
-Adjust the brightness of the image. Differs from the normal "brightness" function because the resulting brightness is always relative to the original image (instead of its current state). The effect is applied immediately.
-
+Adjust the brightness of the image. Differs from the normal "brightness" function because the resulting brightness is always relative to the original image (instead of its current state). The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115254/3c402e1a-6ff4-11e4-8492-91849bb81f57.jpg)
+  
 Special Parameters:
 * `setBrightness`: The degree of brightness relative to the original image. 
+
+Usage:
+```
+{
+"deviceId": "90",
+"id": 0
+"method": "update",
+"setBrightness": 100,
+},
+```
 
 ---
 
@@ -261,7 +275,9 @@ Usage:
 --- 
 <a name="setRed"/>
 ### setRed
-Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.
+Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115256/3dc445f0-6ff4-11e4-83ab-46584aecb447.jpg)
 
 Special Parameters:
 * `setRed`: The degree of intensity of red colour relative to the original image. Values can be positive (more red) or negative (less red), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
@@ -278,8 +294,10 @@ Usage:
 ---
 <a name="setGreen"/>
 ### setGreen
-Adjust the intensity of green in the image. The resulting green values are always relative to the original image (instead of its current state). The effect is applied immediately.
-
+Adjust the intensity of green in the image. The resulting green values are always relative to the original image (instead of its current state). The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115258/3f6232be-6ff4-11e4-85b9-f12ae3033325.jpg)
+  
 Special Parameters:
 * `setGreen`: The degree of intensity of green colour relative to the original image. Values can be positive (more red) or negative (less green), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
 
@@ -295,8 +313,10 @@ Usage:
 ---
 <a name="setBlue"/>
 ### setBlue
-Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.
-
+Adjust the intensity of red in the image. The resulting red values are always relative to the original image (instead of its current state). The effect is applied immediately.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115260/40761c56-6ff4-11e4-9498-9bee12b57fec.jpg)
+  
 Special Parameters:
 * `setBlue`: The degree of intensity of red colour relative to the original image. Values can be positive (more blue) or negative (less blue), and can range from -255 to 255. Values are automatically constrained within the possible range of RGB values.
 

@@ -165,7 +165,9 @@ Usage:
 <a name="transparency"/>
 ### Transparency 
 Adjust the degree of transparency of the image, relative to its current transparency.
-The complete effect occurs over a specified amount of time with a specified amount of effect updates.
+The complete effect occurs over a specified amount of time with a specified amount of effect updates.  
+  
+![](https://cloud.githubusercontent.com/assets/3201506/5115981/95ac46b8-6ffa-11e4-871f-b17d396de6db.gif)
 
 Special Parameters:
 * `transparency`: The magnitude of change that will be applied to the transparency, relative to the current transparency value. Positive values indicate increased opacity and negative values indicate increased transparency. (For example - if a value of -30 is sent, the image will become 30 units more transparent compared to the current value.) Any value can be sent as this parameter, but the final adjusted transparency value is constrained within 1-255, with 1 being almost completely transparent, and 255 being fully opaque.

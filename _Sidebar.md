@@ -1,6 +1,8 @@
 **Getting Started**
 
 * [[Installation]]
+* [[Server OSC Message Protocol]]
+* [[Requesting List of Filenames]]
 
 **Image Processing**
 
@@ -28,4 +30,5 @@
 
 * [[Troubleshooting]]
 * [[Filing Bug Reports]]
+* [[Working with Pure Data]]
 

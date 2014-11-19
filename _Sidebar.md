@@ -14,10 +14,6 @@
 * [[Basic Video]]
 * [[Video Effects]]
 
-**Server**
-
-* [[Server OSC Message Protocol]]
-
 **Advanced**
 
 * [[Master Controls]]

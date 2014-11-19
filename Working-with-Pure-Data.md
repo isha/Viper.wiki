@@ -23,7 +23,7 @@ _**Use**_
 
 -	Create another object called “send /rime deviceId oijgoaij2ojgawojfiawfjoa method create posX 0 posY 0 background 0 image ocean.jpg id 9”. This is the sample message we want to send to processing. It will cause a background image of a particular file (“ocean.jpg”) appear on the screen. 
       -	The “/rime” indicates where the message is coming from. 
-      -	The deviceID is specific to the channel in which the message is travelling through, so changing the deviceID       means changing the channel.    
+      -	The deviceID is specific to the channel in which the message is travelling through, so changing the deviceID       means changing the channel. The Id itself is an arbitrary value with 24 characters. The Ids are located in the Viper folder inside a file called registeredDevices.txt. By adding another arbitrary Id of 24 characters, we open up another channel to send the messages through. 
       -	The “method” can be “create” or “update” depending on what we want to manipulate. In this case we want to create a new image on the screen.
       -	Pos  X and Pos Y will determine where in the screen the image will be placed relative to the origin. 
       -The “background” indiciates that the image should appear behind any other images that are called upon later. 

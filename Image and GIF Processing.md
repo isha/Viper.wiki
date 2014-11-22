@@ -14,6 +14,7 @@
 [setRed](#setRed)  
 [setGreen](#setGreen)  
 [setBlue](#setBlue)  
+[rotate](#rotate)
 
 ---
 <a name="blur"/>
@@ -333,6 +334,24 @@ Usage:
  "id": 0
  "method": "update",
  "setBlue": 100
+},
+```
+---
+
+<a name="rotate"/>
+### rotate
+Rotate the image a specified amount of degrees, relative to the original image. This effect is applied immediately. **NOTE: This effect only applies to still images and not GIFs.
+  
+Special Parameters:
+* `rotate`: The number of degrees to rotate the image. Positive values rotate the image clockwise, and negative values rotate the image counterclockwise.
+
+Usage:
+```
+{
+ "deviceId": "1",
+ "id": 0
+ "method": "update",
+ "rotate": 130
 },
 ```
 ---

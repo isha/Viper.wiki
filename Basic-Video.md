@@ -2,6 +2,7 @@
 [Creating Videos](#createvid)  
 [Moving](#moving)  
 [Scaling](#scaling)   
+[Resizing](#resizing)   
 [Removing](#removing)  
 
 
@@ -64,6 +65,27 @@ Sample message:
 ```
 
 The above message will now draw the video with id 0 double its size (i.e. 200%).
+
+---
+<a name="resizing"/>
+### Resizing
+
+Videos can be resized to specific dimensions. The parameters to be passed for resizing are:
+* `width`: this is the new width in pixels 
+* `height`: this is the new height in pixels 
+
+**Note** that this is a draw time operation and will not affect the actual width and height. Any subsequent draws of this video will use this size (until its changed in a later message). This is done for performance reasons. Actually resizing the video is a cpu-expensive operation.
+
+Sample message:
+```
+  {
+    "deviceId": "99",
+    "method": "update",
+    "id": 0,
+    "width": 200,
+    "height": 200
+  },
+```
 
 ---
 <a name="removing"/>

@@ -3,6 +3,7 @@
 [Creating Animated gifs](#creatinggif)  
 [Moving](#moving)  
 [Scaling](#scaling)   
+[Resizing](#resizing)    
 [Removing](#removing)
 
 ---
@@ -84,6 +85,27 @@ Sample message:
 The above message will now draw the image with id 0 double its size (i.e. 200%).
 
 ---
+<a name="resizing"/>
+### Resizing
+
+Images and gifs can be resized to specific dimensions. The parameters to be passed for resizing are:
+* `width`: this is the new width in pixels 
+* `height`: this is the new height in pixels 
+
+**Note** that this is a draw time operation and will not affect the actual width and height. Any subsequent draws of this image or gif will use this size (until its changed in a later message). This is done for performance reasons. Actually resizing the image is a cpu-expensive operation.
+
+Sample message:
+```
+  {
+    "deviceId": "99",
+    "method": "update",
+    "id": 0,
+    "width": 200,
+    "height": 200
+  },
+```
+
+---
 <a name="removing"/>
 ### Removing
 
@@ -97,4 +119,3 @@ Sample message:
     "id": 0
   },
 ```
-

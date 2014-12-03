@@ -3,6 +3,7 @@
 [Moving](#moving)  
 [Scaling](#scaling)   
 [Resizing](#resizing)   
+[Hiding](#hiding)   
 [Removing](#removing)  
 
 
@@ -20,6 +21,21 @@ Sample message:
     "posX": 500,
     "posY": 500,
     "video": "goldfish.mp4",
+    "id": 0
+  },
+```
+
+You can also create a video but set it to be not visible (hidden) initially:
+
+Sample message:
+```
+  {
+    "deviceId": "21",
+    "method": "create",
+    "posX": 500,
+    "posY": 500,
+    "video": "fish1.mov",
+    "hidden": true,
     "id": 0
   },
 ```
@@ -86,6 +102,39 @@ Sample message:
     "height": 200
   },
 ```
+---
+<a name="hiding"/>
+### Hiding
+
+Videos can be hidden using the following king of message:
+
+Sample message:
+```
+  {
+    "deviceId": "99",
+    "method": "update",
+    "hidden": true,
+    "id": 0
+  },
+```
+
+Or they can be made visible again:
+
+Sample message:
+```
+  {
+    "deviceId": "99",
+    "method": "update",
+    "hidden": false,
+    "id": 0
+  },
+```
+
+**Note:** These updates are idempotent i.e. you can send the above message to a hidden or visible object and it will be made visible in both cases. Thus, if you want to make a video hidden, but aren't sure what its current state is, sending `"hidden": true` will hide it no matter what.
+
+**Alternative:** Instead of an update, the hidden field or visibility is also available as an attribute when creating the object. See [Creating Videos](#createvid).
+
+**Behind the scenes:** Setting an object to hidden only skips the drawing part. Any effects that are in progress will still be applied. Thus, you can create effects like having a video speed up or slow down while toggling visibility on top of it.
 
 ---
 <a name="removing"/>

@@ -4,6 +4,7 @@
 [Device ID issues](#deviceid)  
 [Lagging / Performance Issues](#perf)   
 [Effects not showing up on image](#gifeffect)   
+[Images / Gifs / Videos not showing up](#notshowing)      
 [Other](#other)  
 
 ---
@@ -49,6 +50,14 @@ If you notice lagging of gifs, images etc or general performance issues, try the
 Sometimes non-animated images have a `.gif` file extension. These images will be categorized at animated gifs by Viper and will follow different code paths. If this image is **not** an animated image, the effects will not show up - for reasons unknown.
 
 A possible solution is to convert the file into a .jpg or .png.
+
+---
+<a name="notshowing"/>
+### Images / Gifs / Videos not showing up
+
+Currently, the drawing order is Videos > Images > Gifs. That is, all videos are drawn first then images and then gifs.
+
+Within a specific type, ordering is done by ID. That is video ID 2 will be drawn before video ID 4 - these means that ID 4 will be drawn **over** 2 (if their positioning overlaps).
 
 ---
 <a name="other"/>

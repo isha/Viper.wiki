@@ -14,7 +14,8 @@
 [setRed](#setRed)  
 [setGreen](#setGreen)  
 [setBlue](#setBlue)  
-[rotate](#rotate)
+[rotate](#rotate)   
+[reset](#reset)   
 
 ---
 <a name="blur"/>
@@ -352,6 +353,26 @@ Usage:
  "id": 0
  "method": "update",
  "rotate": 130
+},
+```
+---
+
+
+<a name="reset"/>
+### Reset
+Reset effects on the image. This will reset any blurring, hue, posterize on the image. Size is preserved.
+
+**Note:** This isn't working yet on animated gifs. Also this is untested. Use at your own risk.
+
+Special Parameters:
+* `reset`: The actual value of this key is not used.
+Usage:
+```
+{
+ "deviceId": "1",
+ "id": 0
+ "method": "update",
+ "reset": 1
 },
 ```
 ---

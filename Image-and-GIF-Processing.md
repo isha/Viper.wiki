@@ -167,14 +167,17 @@ Usage:
 <a name="transparency"/>
 ### Transparency 
 Adjust the degree of transparency of the image, relative to its current transparency.
-The complete effect occurs over a specified amount of time with a specified amount of effect updates.  
+The complete effect occurs over a specified amount of time with a specified amount of effect updates. 
+In addition, this effect only works on png's and gif's. (jpg/jpegs do not have alpha channels) 
   
 ![](https://cloud.githubusercontent.com/assets/3201506/5115981/95ac46b8-6ffa-11e4-871f-b17d396de6db.gif)
 
 Special Parameters:
 * `transparency`: The magnitude of change that will be applied to the transparency, relative to the current transparency value. Positive values indicate increased opacity and negative values indicate increased transparency. (For example - if a value of -30 is sent, the image will become 30 units more transparent compared to the current value.) Any value can be sent as this parameter, but the final adjusted transparency value is constrained within 1-255, with 1 being almost completely transparent, and 255 being fully opaque.
-* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
-* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
+* `totaltime`: How long the effect should take to apply, in milliseconds. 
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied. In addition, this value CANNOT be larger than the magnitude of transparency change (the first parameter described above)
+
+Note: Transition performance is dependent on machine, so use a lower rate of updates (less updates over a longer period of time) for better performance.
 
 Usage:
 ```
@@ -190,7 +193,7 @@ Usage:
 ---
 <a name="setTransparency"/>
 ### setTransparency 
-Adjust the degree of transparency of the image. Differs from the normal "transparency" function because it is absolute, and NOT relative to its current transparency. The effect is applied immediately.  
+Adjust the degree of transparency of the image. Differs from the normal "transparency" function because it is absolute, and NOT relative to its current transparency. The effect is applied immediately. In addition, this effect only works on png's and gif's. (jpg/jpegs do not have alpha channels) 
   
 ![](https://cloud.githubusercontent.com/assets/3201506/5115250/3a4a4bc2-6ff4-11e4-95f9-8da0bb88bd8d.jpg)
 
@@ -217,8 +220,10 @@ The complete effect occurs over a specified amount of time with a specified amou
 
 Special Parameters:
 * `brightness`: The magnitude of change that will be applied to the brightness. Each colour value (Red, Green, and Blue) for every pixel in the image is incremented (or decremented) by the number specified in this parameter. Positive values indicate increased brightness and negative values indicate increased darkness. Any integer value can be input, but the resultant RGB values are constrained between 0 and 255. 
-* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
-* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
+* `totaltime`: How long the effect should take to apply, in milliseconds. 
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied. In addition, this value CANNOT be larger than the magnitude of brightness change (the first parameter described above)
+
+Note: Transition performance is dependent on machine, so use a lower rate of updates (less updates over a longer period of time) for better performance.
 
 Usage:
 ```
@@ -263,8 +268,10 @@ The complete effect occurs over a specified amount of time with a specified amou
 Special Parameters:
 * `hue`: The actual value of this key is not used.
 * `red` / `green` / `blue`: The magnitude of change that will be applied to that particular colour. The corresponding colour value for every pixel in the image is incremented (or decremented) by the number specified in this parameter. Positive values indicate increased colour intensity and negative values indicate decreased colour intensity. Any integer value can be input, but the resultant RGB values are constrained between 0 and 255. 
-* `totaltime`: How long the effect should take to apply, in milliseconds. For an immediate change, make this value 0.
-* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied.
+* `totaltime`: How long the effect should take to apply, in milliseconds. 
+* `numupdates`: How many individual effect updates should be applied over the total time, specified above. More updates make the transition smoother, but can slow down overall performance. This parameter must be at least 1 for an effect to be applied. In addition, this value CANNOT be larger than the magnitude of hue change (the first parameters described above)
+
+Note: Transition performance is dependent on machine, so use a lower rate of updates (less updates over a longer period of time) for better performance.
 
 Usage:
 ```
